@@ -1,0 +1,18 @@
+# Orion Personal AI OSS .gitignore
+
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserdata
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+xcuserdata/
+
+# Large model weights should not be committed directly to git.
+*.gguf
+*.safetensors
+*.bin
+*.mlmodelc
+default.metallib

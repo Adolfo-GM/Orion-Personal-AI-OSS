@@ -1,0 +1,14 @@
+{
+  "ori_m": {
+    "displayName": "Ori M",
+    "audioFile": "ori_m_intro.mp3",
+    "language": "english",
+    "transcript": "Hey. I'm Ori, your personal AI. I'm here to think with you, create with you, and help you accomplish things that once seemed impossible. I can explore the world, learn about you, remember what matters, and turn your ideas into reality. But this isn't just about what I can do. It's about what we can do together. So, shall we begin?"
+  },
+  "ori_f": {
+    "displayName": "Ori F",
+    "audioFile": "ori_f_intro.mp3",
+    "language": "english",
+    "transcript": "Hi there! I'm Ori, your personal AI. It's wonderful to finally meet you. Whether you're creating something extraordinary, exploring the unknown, or simply looking for someone to talk to, I'm here for you. I'll get to know you, remember the little things, and help you bring your imagination to life. There's an entire world of possibilities waiting for us. Ready to explore it together?"
+  }
+}
